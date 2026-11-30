@@ -35,3 +35,46 @@ Minimum: -9
 Mean: -6.50
 Odd-indexed elements: [-9]
 Array after adding 5: [ 1 -4]
+---
+
+# Pandas Filtering and Sorting (FPL20)
+
+## Sample 1 (Eligible Students)
+Input:
+4
+Alice 85 90
+Bob 55 80
+Charlie 92 78
+David 70 70
+
+Output:
+   name  marks  attendance
+Charlie   92.0        78.0
+  Alice   85.0        90.0
+Total eligible count: 2
+
+## Sample 2 (No Eligible Students)
+Input:
+3
+Eve 50 85
+Frank 75 60
+Grace 59 74
+
+Output:
+No Eligible students
+
+## Sample 3 (Tied Marks - Sorted Alphabetically)
+Input:
+4
+Zara 80 85
+Aman 80 90
+Rohan 90 80
+Kiran 80 75
+
+Output:
+ name  marks  attendance
+Rohan   90.0        80.0
+ Aman   80.0        90.0
+Kiran   80.0        75.0
+ Zara   80.0        85.0
+Total eligible count: 4
